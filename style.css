@@ -1,0 +1,41 @@
+#hero-section {
+  background-image: url(images/hero-section.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 540px;
+  margin-bottom: 0px;
+}
+.about-section {
+  background-image: url(images/about-section.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+ 
+  height: 850px;
+}
+.about-img {
+  height: 660px;
+  margin: auto;
+
+  width: 460px;
+}
+.about-text {
+  padding-top: 65px;
+  padding-bottom: 140px;
+  padding-left: 65px;
+  padding-right: 65px;
+
+  width: 583px;
+  background-color: #cffcff;
+}
+.contact-section {
+  height: 800px;
+  background: linear-gradient(to top, #0b8a8a, #032424);
+}
+footer{
+    background: linear-gradient(to top, #032424 , #0b8a8a);
+  
+
+}
